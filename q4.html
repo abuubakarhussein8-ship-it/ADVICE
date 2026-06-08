@@ -1,0 +1,52 @@
+<!--
+  Full Name: Abuubkar Hussein Ali
+  Registration Number: 24BITO25
+  Question Number: 4
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Question 4 - Random Advice</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="q4.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Lab 5 API Tasks</a>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Question 1</a></li>
+        <li><a href="q4.html">Question 4</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="advice-shell" aria-labelledby="page-title">
+      <div class="advice-intro">
+        <p class="eyebrow">Question 4 - Advice Slip API</p>
+        <h1 id="page-title">Random Advice</h1>
+        <p>Click the button to fetch a fresh piece of advice from the public API.</p>
+      </div>
+
+      <article class="advice-card" aria-live="polite">
+        <p class="advice-label">Advice Slip</p>
+        <blockquote id="advice-text">Press the button to load advice.</blockquote>
+        <p class="slip-id">Slip ID: <span id="slip-id">Not loaded</span></p>
+        <p id="advice-status" class="advice-status" role="status"></p>
+
+        <button id="advice-button" class="primary-link" type="button">
+          Get New Advice
+        </button>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Full Name: Abuubkar Hussein Ali | Registration Number: 24BITO25 | Question Number: 4</p>
+  </footer>
+</body>
+</html>

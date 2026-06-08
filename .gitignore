@@ -1,0 +1,11 @@
+*
+!/.gitignore
+!/README.md
+!/index.html
+!/styles.css
+!/q4.html
+!/q4.js
+!/assets/
+!/assets/images/
+!/assets/images/lecturer-portrait.svg
+!/assets/images/suza-building.svg
