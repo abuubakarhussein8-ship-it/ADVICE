@@ -3,40 +3,40 @@
 Student: Abuubakar Hussein Ali  
 Registration Number: 24BITO25
 
-## Maelezo ya Kazi
+## Project Description
 
-Hii repository ina majibu ya Lab 5 ya Web Technologies. Kazi kuu iliyokamilishwa hapa ni
-Question 4, ambayo inatumia Advice Slip API kupata random advice na kuionyesha kwenye
-browser bila kureload page.
+This repository contains the Lab 5 Web Technologies assignment work. The completed task is
+Question 4, which uses the Advice Slip API to fetch random advice and display it in the
+browser without reloading the page.
 
 ## Completed Tasks
 
 - Question 4: Random advice page using the Advice Slip API.
-- Button ya kupata advice mpya.
-- Kuonyesha advice kutoka kwenye path `data.slip.advice`.
-- Kuonyesha slip ID kutoka kwenye `data.slip.id`.
-- Kutumia `?t=${Date.now()}` kwenye URL ili kusaidia kupata advice mpya kila click.
-- Kuonyesha ujumbe wa error ikiwa request itashindwa.
+- A button fetches a new piece of advice.
+- The advice text is displayed from the path `data.slip.advice`.
+- The slip ID is displayed from `data.slip.id`.
+- The URL uses `?t=${Date.now()}` to help request fresh advice on every click.
+- A friendly error message is shown if the request fails.
 
 ## Files
 
-- `index.html` - homepage ya project.
-- `styles.css` - styling ya pages.
-- `q4.html` - ukurasa wa Question 4.
-- `q4.js` - JavaScript ya kufetch na kuonyesha advice.
+- `index.html` - the project homepage.
+- `styles.css` - styling for the pages.
+- `q4.html` - the Question 4 page.
+- `q4.js` - JavaScript for fetching and displaying advice.
 
-## Jinsi ya Ku-run
+## How To Run
 
-Fungua terminal ndani ya folder ya project, kisha run:
+Open a terminal inside the project folder, then run:
 
 ```bash
 python -m http.server
 ```
 
-Baada ya hapo fungua browser na tembelea:
+After that, open a browser and visit:
 
 ```text
 http://localhost:8000/
 ```
 
-Kisha fungua Question 4 na bonyeza button kupata random advice.
+Open Question 4 and click the button to get random advice.
